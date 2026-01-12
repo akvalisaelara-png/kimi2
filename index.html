@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Связаться со мной</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 60px 20px;
+    }
+    h1 {
+      margin-bottom: 10px;
+    }
+    p {
+      margin-bottom: 30px;
+      opacity: 0.8;
+    }
+    form {
+      background: #fff;
+      color: #222;
+      padding: 30px 40px;
+      border-radius: 12px;
+      width: 100%;
+      max-width: 420px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+    }
+    label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 18px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 16px;
+    }
+    textarea {
+      resize: vertical;
+      min-height: 100px;
+    }
+    button {
+      width: 100%;
+      padding: 14px;
+      background: #203a43;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #2c5364;
+    }
+    .hidden {
+      display: none;
+    }
+    #success {
+      margin-top: 20px;
+      color: #90ee90;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Напиши мне</h1>
+  <p>Если хочешь связаться — оставь сообщение ниже</p>
+
+  <form action="https://formsubmit.co/ТВОЙ_EMAIL@mail.com" method="POST">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_next" value="https://example.com/thanks.html">
+
+    <label for="name">Имя</label>
+    <input type="text" name="name" required placeholder="Твоё имя"/>
+
+    <label for="email">Email</label>
+    <input type="email" name="email" required placeholder="Твой email"/>
+
+    <label for="message">Сообщение</label>
+    <textarea name="message" required placeholder="Что ты хочешь сказать?"></textarea>
+
+    <button type="submit">Отправить</button>
+  </form>
+
+  <p id="success" class="hidden">Сообщение отправлено! Я отвечу в ближайшее время.</p>
+
+</body>
+</html>
